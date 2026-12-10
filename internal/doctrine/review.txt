@@ -108,7 +108,8 @@ Stale knowledge is worse than no knowledge. If during your review you
 notice an existing entry that's been superseded by work in this
 session, either remove it ("gn rm") or write a new entry that
 references it ("gn write ... --related <old-id>") explaining what
-changed. Don't leave contradictions in the system.
+changed. Don't leave contradictions in the system. Never remove or
+supersede a "Hard rule:" entry without the human's agreement.
 
 WRITING
 
@@ -118,6 +119,16 @@ an existing one, use --related to link them.
   gn write search-endpoint,caching "We added a 60s TTL cache to
   search because uncached p99 was 800ms against a 200ms SLA. Stale
   results are acceptable but product wants them under a minute."
+
+Say how strongly the decision is held, so the next agent knows how
+far to trust it. Start the entry text with "Hard rule:" if the human
+said it must not change, or a law, contract or vendor forces it.
+Start it with "Weak preference:" if the human said they don't mind
+much, said either way is fine, or deferred to you. Otherwise add no
+mark; an unmarked entry is a normal guideline. Judge the strength
+from what the human said and how they said it. Don't ask the human
+to rate each decision; ask only when the decision matters and you
+can't tell. Don't go back and add marks to existing entries.
 
 Commit the .gnosis directory along with your work — entries are shared
 knowledge, and nothing in there needs to be ignored. If this was the

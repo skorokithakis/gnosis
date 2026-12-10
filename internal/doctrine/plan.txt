@@ -51,10 +51,17 @@ If you are an AI agent, gnosis has three touchpoints in your workflow:
    space-separated terms are an implicit AND and will usually return
    nothing.
 
-   Read what comes back. If any recorded decision conflicts with your
-   plan, surface it to the user before proceeding. The recorded
-   decision may still hold, may be stale, or may need explicit
-   supersession — but don't silently contradict it. See "gn help
+   Read what comes back. Entries are guidelines by default, not hard
+   rules. An entry records what someone decided with what they knew
+   at the time, and it may be stale. If an entry conflicts with your
+   plan, check how strongly it is held:
+     - Starts with "Hard rule:": don't contradict it without the
+       user's agreement. Raise the conflict before proceeding.
+     - Starts with "Weak preference:", or has no mark: if your plan
+       is clearly better, you may depart from it without asking
+       first. Afterwards, tell the user what you changed and why, and
+       update or supersede the entry.
+   Either way, never contradict an entry silently. See "gn help
    review" for how to supersede an entry.
 
 2. During work:
