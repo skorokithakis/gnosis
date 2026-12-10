@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.9](https://github.com/skorokithakis/gnosis/compare/v0.5.8...v0.5.9) (2026-12-10)
+
+
+### Features
+
+* Add decision strength guidance to doctrine ([6ca0734](https://github.com/skorokithakis/gnosis/commit/6ca073447b35ca741f0cf411a8f68a9e60cb1512))
+
 ## [0.5.8](https://github.com/skorokithakis/gnosis/compare/v0.5.7...v0.5.8) (2026-11-23)
 
 
